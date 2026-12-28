@@ -13,34 +13,6 @@ Original file is located at
 # **Optimización entera biobjetivo con equidad entre establecimientos y escenarios de demanda**
 # ## Alcance (se verifica en la sección 2)
 # - La base del proyecto es exclusiva de la microred **Cono Sur** (Red San Román, DIRESA Puno), año **2026**,
-#   con **6 establecimientos**. No hay 200 establecimientos ni 15 microredes: la formulación de este
-#   trabajo trabaja con los establecimientos reales que trae la base.
-# - El título del trabajo se **genera desde los datos** (sección 2) para que siempre sea coherente con la
-#   formulación. No se usa el título del documento de referencia del docente (propiedad intelectual).
-#
-# ## Tres limitaciones que el documento debe declarar
-# 1. **No hay denominador**: la base registra dosis aplicadas, no población susceptible ni cobertura.
-#    Sin proyección INEI por distrito y grupo de edad no se puede definir "susceptibles".
-#    El beneficio del modelo se mide en *dosis recuperadas respecto de la capacidad demostrada*,
-#    no en niños protegidos. (Hay un gancho opcional `POBLACION_CSV` en la sección 1.)
-# 2. **El presupuesto no existe en los datos**: costo fijo F, costo por vacunador-día v, recargo α,
-#    vacunadores por equipo m, días de refuerzo δ y equipos disponibles T son **supuestos declarados**.
-# 3. **Datos personales** (DNI, nombres de pacientes y personal, fechas de nacimiento): el script los
-#    descarta al leer, exporta solo agregados y audita los archivos antes de armar el zip.
-#    Nunca subas filas nominales.
-#
-# ## Prácticas del curso que se aplican (etiqueta de origen: FÓRMULA / TEOREMA / PROGRAMA / ARITMÉTICA / DEFINICIÓN)
-# | Práctica | Tema | Dónde aparece |
-# |---|---|---|
-# | 1 | Variables, objetivo, restricciones | Sección 4 (formulación) |
-# | 2 | Símplex, dualidad, precio sombra, holgura, rangos de validez | Sección 6 |
-# | 3 | Programación entera (ramificar y acotar, HiGHS) | Secciones 5 y 7 |
-# | 4 | Programación dinámica (etapas, estados, recurrencia) | Sección 5 (verificación exacta) |
-# | 5 | Recocido simulado y búsqueda tabú | Secciones 5 y 7 |
-# | 6 | Algoritmo genético | Secciones 5 y 7 |
-# | 7 | Memético, NSGA-II y Optuna | Secciones 5, 8 y 9 |
-# (La práctica 8, ruteo, no se aplica: la base no trae coordenadas ni distancias entre establecimientos.)
-
 # %% [markdown]
 # ## Sección 0 · Instalación, librerías y utilidades
 
